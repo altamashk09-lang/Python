@@ -1,2 +1,8 @@
 print("My First Python Program")
-print ("Hello Github")
+name= "Altamash khan"
+age="24"
+city="Gorakhpur"
+print(name)
+print(age)
+print(city)
+
